@@ -1,5 +1,25 @@
 console.log("Website Portofolio Fidela berhasil dimuat dengan baik!");
 
+// Logika Layar Opening (Slide ke atas otomatis setelah 3 detik atau saat diklik)
+const openingScreen = document.getElementById("openingScreen");
+
+if (openingScreen) {
+    const tutupOpening = () => {
+        openingScreen.classList.add("slide-up");
+        setTimeout(() => {
+            openingScreen.style.display = "none";
+        }, 900);
+    };
+
+    // Otomatis slide ke atas setelah 3 detik (3000 ms)
+    window.addEventListener("load", () => {
+        setTimeout(tutupOpening, 3000);
+    });
+
+    // Kalau layar opening diklik langsung masuk
+    openingScreen.addEventListener("click", tutupOpening);
+}
+
 // Logika Tombol Musik Latar (Play / Pause)
 const bgMusic = document.getElementById("bgMusic");
 const musicToggle = document.getElementById("musicToggle");
@@ -60,9 +80,9 @@ Selain aspek teknis, pemahaman dan penerapan budaya kampus menjadi bagian pentin
         summary: `Public speaking adalah teknik memengaruhi pendengar di depan umum agar pesan tersampaikan dan diterima dengan baik, bukan sekadar berbicara lancar di depan banyak orang. Persiapan sebelum tampil sangat penting agar tidak mudah blank atau grogi berlebihan—salah satunya dengan berlatih di depan kaca sambil memperhatikan cara bicara, mimik muka, dan kenyamanan penyampaian. Saat maju ke depan, langkah, jeda sejenak, penampilan rapi, dan tata bahasa terstruktur turut membentuk kesan pertama.
 
 Beberapa detail teknis yang ditekankan meliputi:
-• Cara memegang mic: Posisi pas dan stabil, tidak terlalu jauh hingga suara hilang atau terlalu dekat hingga suara pecah/napas terdengar, tidak menutup kepala mic agar suara tetap bersih, serta diposisikan di bawah wajah agar mimik wajah tidak tertutupi.
-• Ekspresi dan kontak mata: Ekspresi wajah yang hidup dan wajar membuat penyampaian lebih terbuka dan meyakinkan, diiringi kontak mata ke audiens agar terasa seperti dialog dua arah.
-• Gesture: Gerakan tangan dan tubuh yang natural dan terukur membantu menegaskan poin utama sekaligus membuat audiens lebih nyaman dan percaya.`,
+- Cara memegang mic: Posisi pas dan stabil, tidak terlalu jauh hingga suara hilang atau terlalu dekat hingga suara pecah/napas terdengar, tidak menutup kepala mic agar suara tetap bersih, serta diposisikan di bawah wajah agar mimik wajah tidak tertutupi.
+- Ekspresi dan kontak mata: Ekspresi wajah yang hidup dan wajar membuat penyampaian lebih terbuka dan meyakinkan, diiringi kontak mata ke audiens agar terasa seperti dialog dua arah.
+- Gesture: Gerakan tangan dan tubuh yang natural dan terukur membantu menegaskan poin utama sekaligus membuat audiens lebih nyaman dan percaya.`,
         reflection: "Teknik dasar seperti latihan di depan kaca, mengatur jeda, menjaga kontak mata, dan menggunakan gesture yang terukur membuat public speaking terasa lebih terstruktur dan bisa dilatih bertahap. Hal ini sangat relevan untuk melatih rasa percaya diri saya saat presentasi kelas, diskusi kelompok, maupun berbicara di forum organisasi."
     },
     {
@@ -72,11 +92,11 @@ Beberapa detail teknis yang ditekankan meliputi:
         summary: `Peralihan dari SMA ke perkuliahan membawa perubahan signifikan—mulai dari budaya belajar, kemandirian yang lebih besar, hingga tekanan akademik dan sosial—yang dapat memengaruhi kondisi mental mahasiswa. Menjaga kesehatan psikologis diperlukan agar proses studi berjalan lebih seimbang.
 
 Salah satu metode refleksi diri yang diperkenalkan adalah menuliskan pengalaman dan perasaan melalui Kompas Jiwa yang memuat lima komponen:
-• Titik Balik: Peristiwa atau pengalaman penting yang mendorong perubahan cara pandang atau keputusan.
-• Modal Awal: Bekal yang sudah dimiliki sejak awal berupa nilai, dukungan lingkungan, maupun pengalaman sebelumnya.
-• Celah Pertumbuhan: Aspek yang masih perlu diperbaiki dan dikembangkan untuk meningkatkan kualitas diri.
-• Potensi Diri: Kemampuan atau kekuatan dalam diri yang perlu digali dan dimanfaatkan secara optimal.
-• Arah Hidup: Tujuan atau arah yang ingin dituju ke depan secara lebih sadar.`,
+- Titik Balik: Peristiwa atau pengalaman penting yang mendorong perubahan cara pandang atau keputusan.
+- Modal Awal: Bekal yang sudah dimiliki sejak awal berupa nilai, dukungan lingkungan, maupun pengalaman sebelumnya.
+- Celah Pertumbuhan: Aspek yang masih perlu diperbaiki dan dikembangkan untuk meningkatkan kualitas diri.
+- Potensi Diri: Kemampuan atau kekuatan dalam diri yang perlu digali dan dimanfaatkan secara optimal.
+- Arah Hidup: Tujuan atau arah yang ingin dituju ke depan secara lebih sadar.`,
         reflection: "Di masa awal kuliah yang sering memunculkan rasa kurang percaya diri atau kecenderungan membandingkan diri dengan orang lain, metode Kompas Jiwa membantu saya melakukan evaluasi diri secara lebih jernih dan terarah. Dengan mengenali modal awal, celah pertumbuhan, dan potensi diri, saya bisa menyusun langkah belajar dan pengembangan diri tanpa terjebak membandingkan proses dengan orang lain."
     }
 ];

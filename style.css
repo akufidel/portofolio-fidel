@@ -29,6 +29,66 @@ body {
     line-height: 1.6;
 }
 
+/* Layar Opening / Splash Screen */
+.opening-screen {
+    position: fixed;
+    inset: 0;
+    background: radial-gradient(circle at center, var(--oceanic-noir) 0%, var(--chaos-black) 85%);
+    z-index: 9999;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    transition: transform 0.85s cubic-bezier(0.76, 0, 0.24, 1), opacity 0.65s ease;
+}
+
+.opening-screen.slide-up {
+    transform: translateY(-100%);
+    opacity: 0;
+    pointer-events: none;
+}
+
+.opening-content {
+    text-align: center;
+    animation: catAppear 0.6s ease-out;
+}
+
+.opening-cat {
+    font-size: 2.6rem;
+    font-weight: 700;
+    color: var(--text-light);
+    letter-spacing: 2px;
+    text-shadow: 0 0 22px rgba(53, 105, 163, 0.75);
+    animation: catHop 1.1s ease-in-out infinite;
+}
+
+.opening-sub {
+    margin-top: 0.7rem;
+    font-size: 0.88rem;
+    color: var(--text-muted);
+    letter-spacing: 0.5px;
+}
+
+@keyframes catAppear {
+    from {
+        opacity: 0;
+        transform: translateY(14px) scale(0.95);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+@keyframes catHop {
+    0%, 100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-8px);
+    }
+}
+
 /* Tombol Mini Musik Melayang */
 .music-btn {
     position: fixed;
