@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Portofolio - Profil Pribadi</title>
+    <title>Portofolio - Fidela Noor Salsabila Tiyasa</title>
     <link rel="stylesheet" href="style.css">
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -11,6 +11,15 @@
     <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
 </head>
 <body>
+
+    <!-- Audio Latar (Taruh file lagumu di folder audio/bgm.mp3) -->
+    <audio id="bgMusic" src="audio/bgm.mp3" loop preload="metadata"></audio>
+
+    <!-- Tombol Mini Play / Pause Musik -->
+    <button id="musicToggle" class="music-btn" type="button" aria-label="Putar atau jeda musik latar" aria-pressed="false">
+        <span class="music-icon" id="musicIcon">♫</span>
+        <span class="music-label" id="musicLabel">Musik</span>
+    </button>
 
     <!-- Header & Navbar dengan Background Gambar -->
     <header id="home" class="hero">
@@ -20,6 +29,8 @@
                 <li><a href="#about">Tentang</a></li>
                 <li><a href="#education">Pendidikan</a></li>
                 <li><a href="#experience">Pengalaman</a></li>
+                <li><a href="#kaderisasi">Catatan PARTISI</a></li>
+                <li><a href="#favorites">Favorit</a></li>
                 <li><a href="#contact">Kontak</a></li>
             </ul>
         </nav>
@@ -29,6 +40,10 @@
                 <p class="tagline">══════⊹⊱≼≽⊰⊹══════</p>
                 <h1>Fidela Noor Salsabila Tiyasa</h1>
                 <p class="tagline">Mahasiswa Sistem Informasi | Antusias UI/UX, Web Dev & Software Engineer ഒ·˚</p>
+                <div class="hero-cta">
+                    <a href="#kaderisasi" class="btn-primary">Lihat Rangkuman PARTISI</a>
+                    <a href="#contact" class="btn-secondary">Hubungi Saya</a>
+                </div>
             </div>
         </div>
     </header>
@@ -38,7 +53,14 @@
         <div class="container">
             <h2>Tentang Saya ഒ·˚</h2>
             <div class="card-box">
-                <p>Salam kenal! Aku Fidel, mahasiswi baru Sistem Informasi di Universitas Tanjungpura. Memiliki ketertarikan yang mendalam terhadap dunia IT sekaligus Bisnis Manajemen ˙ᵕ˙</p>
+                <p>Salam kenal! Aku Fidel, mahasiswi Sistem Informasi di Universitas Tanjungpura. Memiliki ketertarikan yang mendalam terhadap dunia IT, desain UI/UX, pengembangan web, sekaligus Bisnis Manajemen ˙ᵕ˙</p>
+                <div class="skills-wrap">
+                    <span class="skill-tag">HTML &amp; CSS</span>
+                    <span class="skill-tag">JavaScript</span>
+                    <span class="skill-tag">Python</span>
+                    <span class="skill-tag">UI/UX &amp; Figma</span>
+                    <span class="skill-tag">Git &amp; GitHub</span>
+                </div>
             </div>
         </div>
     </section>
@@ -79,10 +101,183 @@
         </div>
     </section>
 
+    <!-- Catatan Kaderisasi PARTISI -->
+    <section id="kaderisasi" class="section alt-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Catatan PARTISI I &amp; II ഒ·</h2>
+                <p class="section-subtitle">Rangkuman materi, poin esensial, dan refleksi pribadi dari seluruh rangkaian sesi kaderisasi PARTISI. Klik tombol pada masing-masing kartu untuk membaca ulasan lengkapnya.</p>
+            </div>
+
+            <div class="partisi-grid">
+                <!-- Materi 1 -->
+                <article class="partisi-card">
+                    <div class="partisi-img-wrap">
+                        <img src="img/hmsi-logo.png" alt="Mengenal HMSI, Makna Kaderisasi, dan Dinamika Organisasi" class="partisi-img">
+                        <span class="materi-badge">PARTISI I • 01</span>
+                    </div>
+                    <div class="partisi-body">
+                        <h3>Mengenal HMSI, Makna Kaderisasi, dan Dinamika Organisasi</h3>
+                        <p class="speaker">by: Nabil Nur Fauzan &amp; Syukri Mar-Am</p>
+                        <p class="short-desc">Mengenal sejarah dan peran HMSI, esensi serta alur kaderisasi mahasiswa Sistem Informasi, dan cara menyeimbangkan akademik dengan organisasi.</p>
+                        <button class="btn-read" data-materi="0">Baca Rangkuman</button>
+                    </div>
+                </article>
+
+                <!-- Materi 2 -->
+                <article class="partisi-card">
+                    <div class="partisi-img-wrap">
+                        <img src="img/SISFO.jpg" alt="Sistem Informasi dan Budaya Kampus" class="partisi-img">
+                        <span class="materi-badge">PARTISI I • 02</span>
+                    </div>
+                    <div class="partisi-body">
+                        <h3>Sistem Informasi dan Budaya Kampus</h3>
+                        <p class="speaker">by: Devi Gusmita, S.Kom., M.Kom.</p>
+                        <p class="short-desc">Irisan teknologi, manajemen, dan bisnis dalam Sistem Informasi serta pentingnya etika, sopan santun, dan adab komunikasi di lingkungan kampus.</p>
+                        <button class="btn-read" data-materi="1">Baca Rangkuman</button>
+                    </div>
+                </article>
+
+                <!-- Materi 3 -->
+                <article class="partisi-card">
+                    <div class="partisi-img-wrap">
+                        <img src="img/publicspeaking.jpeg" alt="Public Speaking Skill" class="partisi-img">
+                        <span class="materi-badge">PARTISI II • 03</span>
+                    </div>
+                    <div class="partisi-body">
+                        <h3>Public Speaking Skill</h3>
+                        <p class="speaker">by: Irwansyah, S.Sos., CPSP</p>
+                        <p class="short-desc">Teknik menyampaikan pesan di depan umum secara meyakinkan, mulai dari persiapan latihan, cara memegang mic, kontak mata, hingga gesture.</p>
+                        <button class="btn-read" data-materi="2">Baca Rangkuman</button>
+                    </div>
+                </article>
+
+                <!-- Materi 4 -->
+                <article class="partisi-card">
+                    <div class="partisi-img-wrap">
+                        <img src="img/kompas.jpg" alt="Psikologi" class="partisi-img">
+                        <span class="materi-badge">PARTISI II • 04</span>
+                    </div>
+                    <div class="partisi-body">
+                        <h3>Psikologi</h3>
+                        <p class="speaker">by: Fitri</p>
+                        <p class="short-desc">Menjaga kesehatan mental saat transisi menuju dunia perkuliahan serta mengenali posisi dan arah diri melalui lima komponen Kompas Jiwa.</p>
+                        <button class="btn-read" data-materi="3">Baca Rangkuman</button>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tentang Aku Lagi: Top Songs, Top Webtoon & Top Movies (Dengan Gambar di Samping Kanan) -->
+    <section id="favorites" class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2>My Top Favs ഒ·˚</h2>
+                <p class="section-subtitle">Little things that makes me happy!!</p>
+            </div>
+
+            <div class="fav-categories">
+                <!-- My Top Songs -->
+                <div class="fav-block">
+                    <h3>♫ Top Songs</h3>
+                    <div class="fav-grid">
+                        <div class="fav-item">
+                            <div class="fav-info">
+                                <span class="fav-rank">#01</span>
+                                <h4>Actor</h4>
+                                <p class="fav-meta">Conan Gray</p>
+                            </div>
+                            <img src="img/song-actor.jpg" alt="Cover Actor - Conan Gray" class="fav-thumb">
+                        </div>
+                        <div class="fav-item">
+                            <div class="fav-info">
+                                <span class="fav-rank">#02</span>
+                                <h4>Line Without a Hook</h4>
+                                <p class="fav-meta">Ricky Montgomery</p>
+                            </div>
+                            <img src="img/song-line.jpg" alt="Cover Line Without a Hook - Ricky Montgomery" class="fav-thumb">
+                        </div>
+                        <div class="fav-item">
+                            <div class="fav-info">
+                                <span class="fav-rank">#03</span>
+                                <h4>Lovergirl</h4>
+                                <p class="fav-meta">Saturra</p>
+                            </div>
+                            <img src="img/song-lovergirl.jpg" alt="Cover Lover Girl - Saturra" class="fav-thumb">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Top Webtoon -->
+                <div class="fav-block">
+                    <h3>✦ Top Webtoon</h3>
+                    <div class="fav-grid">
+                        <div class="fav-item">
+                            <div class="fav-info">
+                                <span class="fav-rank">#01</span>
+                                <h4>Born From Death</h4>
+                                <p class="fav-meta">Tan Feli</p>
+                            </div>
+                            <img src="img/webtoon-bfd.jpg" alt="Cover Born From Death" class="fav-thumb">
+                        </div>
+                        <div class="fav-item">
+                            <div class="fav-info">
+                                <span class="fav-rank">#02</span>
+                                <h4>Weak Hero</h4>
+                                <p class="fav-meta">SeoPass &amp; RAZEN</p>
+                            </div>
+                            <img src="img/webtoon-weakhero.jpg" alt="Cover Weak Hero" class="fav-thumb">
+                        </div>
+                        <div class="fav-item">
+                            <div class="fav-info">
+                                <span class="fav-rank">#03</span>
+                                <h4>Like Mother Like Daughter</h4>
+                                <p class="fav-meta">YIDAHM</p>
+                            </div>
+                            <img src="img/webtoon-lmld.jpg" alt="Cover Like Mother Like Daughter" class="fav-thumb">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Top Movies -->
+                <div class="fav-block">
+                    <h3>📽 Top Movies</h3>
+                    <div class="fav-grid">
+                        <div class="fav-item">
+                            <div class="fav-info">
+                                <span class="fav-rank">#01</span>
+                                <h4>Moriarty The Patriot</h4>
+                                <p class="fav-meta">2020 (Mystery, Crime, Psychological Thriller)</p>
+                            </div>
+                            <img src="img/movie-moriarty.jpg" alt="Poster Moriarty The Patriot" class="fav-thumb">
+                        </div>
+                        <div class="fav-item">
+                            <div class="fav-info">
+                                <span class="fav-rank">#02</span>
+                                <h4>Kubo and the Two Strings</h4>
+                                <p class="fav-meta">2016 (Animation, Fantasy, Action, Family Drama)</p>
+                            </div>
+                            <img src="img/movie-kubo.jpg" alt="Poster Kubo and the Two Strings" class="fav-thumb">
+                        </div>
+                        <div class="fav-item">
+                            <div class="fav-info">
+                                <span class="fav-rank">#03</span>
+                                <h4>Diary of a Wimpy Kid: Rodrick Rules</h4>
+                                <p class="fav-meta">2010 (Kids, Comedy)</p>
+                            </div>
+                            <img src="img/movie-wimpykid.jpg" alt="Poster Diary of a Wimpy Kid" class="fav-thumb">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
     <!-- Kontak & Footer -->
     <footer id="contact" class="footer">
         <div class="container">
-            <h2>Kontak & Sosial Media</h2>
+            <h2>Kontak &amp; Sosial Media</h2>
             <p>Email: <a href="mailto:fidelatiyasa26@gmail.com">fidelatiyasa26@gmail.com</a></p>
             <div class="social-links">
                 <a href="https://www.instagram.com/fdl.tys/" target="_blank">Instagram</a>
@@ -93,6 +288,26 @@
             <p class="copyright">&copy; 2026 Fidela. All Rights Reserved.</p>
         </div>
     </footer>
+
+    <!-- Modal Pop-up untuk Detail Rangkuman Materi PARTISI -->
+    <div id="materiModal" class="modal-overlay" aria-hidden="true">
+        <div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+            <button class="modal-close" id="closeModal" aria-label="Tutup">&times;</button>
+            <span class="modal-badge" id="modalBadge">Materi 01</span>
+            <h3 id="modalTitle">[JUDUL MATERI]</h3>
+            <p class="modal-speaker" id="modalSpeaker">by: tamu</p>
+            
+            <div class="modal-section">
+                <h4>Poin Esensial &amp; Gagasan Utama</h4>
+                <p id="modalSummary">Isi rangkuman materi akan muncul di sini.</p>
+            </div>
+
+            <div class="modal-section reflection-box">
+                <h4>Refleksi &amp; Insight Pribadi</h4>
+                <p id="modalReflection">Isi refleksi pribadi akan muncul di sini.</p>
+            </div>
+        </div>
+    </div>
 
     <script src="script.js"></script>
 </body>
